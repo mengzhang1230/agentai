@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# AgentAI — RAG Chatbot with Document + Web Retrieval
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+AgentAI is a conversational assistant for internal documents. You upload PDFs and ask questions by typing or by voice. For each question it returns **two answers side by side**: one grounded in the uploaded documents (RAG over a FAISS vector index) and one from real-time web search (SerpAPI). Answers can also be read aloud.
 
-## Available Scripts
+**Tech stack:** React · Ant Design · react-speech-recognition · speak-tts · Node.js · Express · LangChain · OpenAI (embeddings + chat) · FAISS · SerpAPI · Model Context Protocol (MCP)
 
-In the project directory, you can run:
+## Architecture
 
-### `npm start`
+```
+React UI (text / voice input, spoken answers)
+      │  POST /upload (PDF)          GET /chat?question=
+      ▼                               ▼
+Express server ── on upload: PDF → chunks (500 chars) → OpenAI embeddings → FAISS index (saved to disk)
+      │
+      └─ on question, two paths run in parallel (Promise.allSettled + per-path timeouts)
+           ├─ RAG path:  FAISS retriever (top-4 chunks) → prompt → LLM → document-grounded answer
+           └─ Web path:  LangChain tool → SerpAPI → LLM → real-time web answer
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Ingestion** (`server/chat.js`): PDFs are loaded with LangChain's `PDFLoader`, split with `RecursiveCharacterTextSplitter`, embedded with OpenAI embeddings, and stored in a **FAISS** index (`IndexFlatL2`, exact search). The index is built once at upload time and persisted, so asking a question only does retrieval and generation.
+- **Dual-path retrieval** (`server/server.js`): the document path and the web path run concurrently with `Promise.allSettled`. Each path has its own timeout (30 s for RAG, 10 s for web), so if one path fails or hangs, the other path's answer is still returned along with a short message saying which path failed.
+- **Web search tools:** `server/chat-web.js` calls SerpAPI through a LangChain tool. `server/mcp-server.js` / `server/chat-mcp.js` expose the same search as an **MCP server tool** (stdio transport, zod-validated input). This is an alternative integration that is kept in the repo.
+- **Voice I/O** (`src/components/ChatComponent.js`): speech-to-text with `react-speech-recognition` and text-to-speech with `speak-tts`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Evaluation
 
-### `npm test`
+The scripts are in [`server/eval/`](server/eval) (see its README).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+**Retrieval accuracy**: 50 questions were generated from a 212-chunk PDF, each tied to the chunk that contains its answer, and the test checks whether that chunk is retrieved:
 
-### `npm run build`
+| hit@1 | hit@3 | hit@4 (retriever default) | hit@5 | MRR |
+|---|---|---|---|---|
+| 0.76 | 0.88 | **0.96** | 0.96 | 0.83 |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Raw results are in [`server/eval/retrieval-results.json`](server/eval/retrieval-results.json). `overlap-eval.js` compares different chunk-overlap settings; adding overlap did not improve retrieval, so overlap is set to 0.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Load and latency scripts are also included: `loadtest.js` (concurrent requests against the FAISS retrieval layer through Express) and `rag-latency.js` (end-to-end RAG latency).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Run locally
 
-### `npm run eject`
+```bash
+# 1. Install
+npm install
+cd server && npm install && cd ..
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# 2. Configure keys
+cp server/.env.example server/.env   # then fill in OPENAI_API_KEY and SERPAPI_KEY
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# 3. Start frontend (http://localhost:3000) and backend (http://localhost:5001) together
+npm run dev
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## API
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Method | Path | Description |
+|---|---|---|
+| POST | `/upload` | Upload a PDF (multipart field `file`); builds or updates the FAISS index |
+| GET | `/chat?question=...` | Returns the document-grounded answer and the web answer |
 
-## Learn More
+## Project structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+src/            React client (chat UI, PDF uploader, voice input/output)
+server/         Express API, RAG pipeline, web search (LangChain tool + MCP server)
+server/eval/    Retrieval-accuracy, overlap, load and latency evaluation scripts
+```
