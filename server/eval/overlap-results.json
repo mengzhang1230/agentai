@@ -1,0 +1,796 @@
+{
+  "date": "2026-11-30T21:56:38.230Z",
+  "coverThreshold": 0.5,
+  "results": [
+    {
+      "overlap": 0,
+      "chunks": 212,
+      "hitAtK": {
+        "1": 0.76,
+        "3": 0.88,
+        "4": 0.96,
+        "5": 0.96
+      },
+      "mrr": 0.83,
+      "perQuestion": [
+        {
+          "chunkId": 0,
+          "question": "When was this note last updated?",
+          "rank": 3
+        },
+        {
+          "chunkId": 4,
+          "question": "When MVP experiments have confirmed all key business-model assumptions, what milestone does the startup achieve and what can it begin doing next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 9,
+          "question": "What three operational practices does the lean startup use to accelerate innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 13,
+          "question": "Whose feedback guides revisions to a startup’s product and business model in the improvisational method?",
+          "rank": 1
+        },
+        {
+          "chunkId": 17,
+          "question": "Which individual is granted exclusive access to this document in 2016?",
+          "rank": 0
+        },
+        {
+          "chunkId": 21,
+          "question": "What market forces might push the venture to scale quickly, and what growth limits or late-entrant advantages could counterbalance that drive?",
+          "rank": 1
+        },
+        {
+          "chunkId": 26,
+          "question": "What does the passage say entrepreneurs should do for each part of the business model concerning hypotheses?",
+          "rank": 4
+        },
+        {
+          "chunkId": 30,
+          "question": "In the example conversion funnel, which two stage-to-stage transitions are mentioned where only a fraction of people advance?",
+          "rank": 1
+        },
+        {
+          "chunkId": 34,
+          "question": "What must a team determine about its target market before it can form testable assumptions about customer acquisition costs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 38,
+          "question": "What effect does launching multiple MVPs have on a startup’s product development batch sizes and cycle times?",
+          "rank": 1
+        },
+        {
+          "chunkId": 42,
+          "question": "Why did the team opt for instant teleportation instead of animated walking for avatars in their MVP?",
+          "rank": 1
+        },
+        {
+          "chunkId": 46,
+          "question": "What prompts teams to load an MVP with complex features when courting first adopters, and how could typical customers regard those additions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 50,
+          "question": "Who was responsible for directing user questions to appropriate people during Aardvark’s early SMS trial?",
+          "rank": 1
+        },
+        {
+          "chunkId": 54,
+          "question": "At the first of the two rental events, what proportion of the 125 attendees ended up renting a dress?",
+          "rank": 3
+        },
+        {
+          "chunkId": 58,
+          "question": "What rental percentage did the PDF pilot achieve, and did it clear the pre-set viability bar?",
+          "rank": 1
+        },
+        {
+          "chunkId": 62,
+          "question": "What could cause test users to abandon a prototype even if they like its concept, and what approach enables iterative improvement of the product’s design?",
+          "rank": 1
+        },
+        {
+          "chunkId": 67,
+          "question": "How does the MVP testing method reduce reputation-related risk when an early product may be sparse in features or contain bugs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 71,
+          "question": "What possible effect on their regular retail business made designers hesitant to back a rental model?",
+          "rank": 1
+        },
+        {
+          "chunkId": 75,
+          "question": "Which of Facebook’s two new features—Beacon or News Feed—was ultimately kept after users protested?",
+          "rank": 1
+        },
+        {
+          "chunkId": 79,
+          "question": "What did eBay users request from PayPal shortly after launch regarding their auction listings?",
+          "rank": 1
+        },
+        {
+          "chunkId": 83,
+          "question": "Under what circumstances might an entrepreneur choose to pivot?",
+          "rank": 2
+        },
+        {
+          "chunkId": 87,
+          "question": "Once the venture shows it can satisfy workers, customers, partners, and investors, what actions should it take next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 91,
+          "question": "Under what three circumstances does the author recommend modifying lean methods or choosing a different development path?",
+          "rank": 1
+        },
+        {
+          "chunkId": 95,
+          "question": "In drug development, what do clinical trial rules prohibit researchers from doing with not-yet-validated compounds?",
+          "rank": 1
+        },
+        {
+          "chunkId": 99,
+          "question": "When a real product can’t be placed with users early in development, what method should an entrepreneur use to test their assumptions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 105,
+          "question": "How many alternative approaches to launching a new product, aside from the hypothesis-driven method, does the appendix say to consider?",
+          "rank": 1
+        },
+        {
+          "chunkId": 109,
+          "question": "What is the alternative name commonly used for the stage-gate project planning method?",
+          "rank": 2
+        },
+        {
+          "chunkId": 113,
+          "question": "Which kind of product effort in large companies is the waterfall method well-suited for, and why can strictly using it create problems for startups building breakthrough products?",
+          "rank": 1
+        },
+        {
+          "chunkId": 117,
+          "question": "In steering a new venture, lacking what makes it hard to decide when and how to change course?",
+          "rank": 1
+        },
+        {
+          "chunkId": 121,
+          "question": "What common shortcoming do the “Build-It-and-They-Will-Come” and waterfall startup approaches share regarding how they handle direction and feedback?",
+          "rank": 1
+        },
+        {
+          "chunkId": 125,
+          "question": "Which three influences shaped the guidelines for entrepreneurial idea generation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 129,
+          "question": "What term does the passage use for creating new ideas by linking unrelated concepts?",
+          "rank": 1
+        },
+        {
+          "chunkId": 133,
+          "question": "What three guidelines should shape a good brainstorming session for entrepreneurs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 138,
+          "question": "What follow-up should an entrepreneur pursue if a large share of landing-page visitors register, given that signups don’t involve a purchase commitment?",
+          "rank": 1
+        },
+        {
+          "chunkId": 142,
+          "question": "In direct marketing, what term is used for mailing offers for a magazine that hasn’t been produced yet to gauge interest?",
+          "rank": 1
+        },
+        {
+          "chunkId": 146,
+          "question": "What is the name of the bias that leads people to overrate positive outcomes while downplaying the chances of negative ones?",
+          "rank": 2
+        },
+        {
+          "chunkId": 150,
+          "question": "How many of the poorly evaluated inventions were brought to market, and did any of them succeed?",
+          "rank": 1
+        },
+        {
+          "chunkId": 154,
+          "question": "For completely novel offerings, what effect does the lean startup approach have on the dependability of entrepreneurs’ estimates?",
+          "rank": 1
+        },
+        {
+          "chunkId": 158,
+          "question": "When assessing whether to continue a project, what should a rational person base the decision on instead of prior unrecoverable expenditures?",
+          "rank": 1
+        },
+        {
+          "chunkId": 162,
+          "question": "After its strategic shift, what line of business did Chegg enter?",
+          "rank": 1
+        },
+        {
+          "chunkId": 167,
+          "question": "According to the passage, at what milestone should a startup begin scaling its business?",
+          "rank": 1
+        },
+        {
+          "chunkId": 171,
+          "question": "According to the passage, what type of platform might justifiably expand before becoming profitable due to strong network effects?",
+          "rank": 4
+        },
+        {
+          "chunkId": 176,
+          "question": "Who is especially likely to found a startup that can immediately raise very large venture capital rounds?",
+          "rank": 3
+        },
+        {
+          "chunkId": 180,
+          "question": "Which two big firms are cited as training their managers to adopt lean startup approaches?",
+          "rank": 1
+        },
+        {
+          "chunkId": 185,
+          "question": "List the four categories into which the passage groups the key decisions that make up a startup’s business model.",
+          "rank": 1
+        },
+        {
+          "chunkId": 189,
+          "question": "When do lean startups begin to scale their business?",
+          "rank": 0
+        },
+        {
+          "chunkId": 194,
+          "question": "Which publisher released Eric Ries’s The Lean Startup, and in what year?",
+          "rank": 4
+        },
+        {
+          "chunkId": 198,
+          "question": "Which company’s tech spinoffs were used as evidence in the Industrial and Corporate Change article on how business models capture value from innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 202,
+          "question": "What is the Harvard Business School case number for Eisenmann and Winig’s study on Rent the Runway?",
+          "rank": 1
+        },
+        {
+          "chunkId": 207,
+          "question": "What is the number of the Harvard Business School technical note by Cespedes that addresses letters of intent?",
+          "rank": 4
+        }
+      ],
+      "strictHit4": 0.96
+    },
+    {
+      "overlap": 50,
+      "chunks": 212,
+      "hitAtK": {
+        "1": 0.72,
+        "3": 0.9,
+        "4": 0.94,
+        "5": 0.96
+      },
+      "mrr": 0.8140000000000001,
+      "perQuestion": [
+        {
+          "chunkId": 0,
+          "question": "When was this note last updated?",
+          "rank": 2
+        },
+        {
+          "chunkId": 4,
+          "question": "When MVP experiments have confirmed all key business-model assumptions, what milestone does the startup achieve and what can it begin doing next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 9,
+          "question": "What three operational practices does the lean startup use to accelerate innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 13,
+          "question": "Whose feedback guides revisions to a startup’s product and business model in the improvisational method?",
+          "rank": 1
+        },
+        {
+          "chunkId": 17,
+          "question": "Which individual is granted exclusive access to this document in 2016?",
+          "rank": 0
+        },
+        {
+          "chunkId": 21,
+          "question": "What market forces might push the venture to scale quickly, and what growth limits or late-entrant advantages could counterbalance that drive?",
+          "rank": 2
+        },
+        {
+          "chunkId": 26,
+          "question": "What does the passage say entrepreneurs should do for each part of the business model concerning hypotheses?",
+          "rank": 3
+        },
+        {
+          "chunkId": 30,
+          "question": "In the example conversion funnel, which two stage-to-stage transitions are mentioned where only a fraction of people advance?",
+          "rank": 1
+        },
+        {
+          "chunkId": 34,
+          "question": "What must a team determine about its target market before it can form testable assumptions about customer acquisition costs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 38,
+          "question": "What effect does launching multiple MVPs have on a startup’s product development batch sizes and cycle times?",
+          "rank": 1
+        },
+        {
+          "chunkId": 42,
+          "question": "Why did the team opt for instant teleportation instead of animated walking for avatars in their MVP?",
+          "rank": 1
+        },
+        {
+          "chunkId": 46,
+          "question": "What prompts teams to load an MVP with complex features when courting first adopters, and how could typical customers regard those additions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 50,
+          "question": "Who was responsible for directing user questions to appropriate people during Aardvark’s early SMS trial?",
+          "rank": 1
+        },
+        {
+          "chunkId": 54,
+          "question": "At the first of the two rental events, what proportion of the 125 attendees ended up renting a dress?",
+          "rank": 3
+        },
+        {
+          "chunkId": 58,
+          "question": "What rental percentage did the PDF pilot achieve, and did it clear the pre-set viability bar?",
+          "rank": 1
+        },
+        {
+          "chunkId": 62,
+          "question": "What could cause test users to abandon a prototype even if they like its concept, and what approach enables iterative improvement of the product’s design?",
+          "rank": 1
+        },
+        {
+          "chunkId": 67,
+          "question": "How does the MVP testing method reduce reputation-related risk when an early product may be sparse in features or contain bugs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 71,
+          "question": "What possible effect on their regular retail business made designers hesitant to back a rental model?",
+          "rank": 1
+        },
+        {
+          "chunkId": 75,
+          "question": "Which of Facebook’s two new features—Beacon or News Feed—was ultimately kept after users protested?",
+          "rank": 1
+        },
+        {
+          "chunkId": 79,
+          "question": "What did eBay users request from PayPal shortly after launch regarding their auction listings?",
+          "rank": 1
+        },
+        {
+          "chunkId": 83,
+          "question": "Under what circumstances might an entrepreneur choose to pivot?",
+          "rank": 1
+        },
+        {
+          "chunkId": 87,
+          "question": "Once the venture shows it can satisfy workers, customers, partners, and investors, what actions should it take next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 91,
+          "question": "Under what three circumstances does the author recommend modifying lean methods or choosing a different development path?",
+          "rank": 1
+        },
+        {
+          "chunkId": 95,
+          "question": "In drug development, what do clinical trial rules prohibit researchers from doing with not-yet-validated compounds?",
+          "rank": 1
+        },
+        {
+          "chunkId": 99,
+          "question": "When a real product can’t be placed with users early in development, what method should an entrepreneur use to test their assumptions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 105,
+          "question": "How many alternative approaches to launching a new product, aside from the hypothesis-driven method, does the appendix say to consider?",
+          "rank": 1
+        },
+        {
+          "chunkId": 109,
+          "question": "What is the alternative name commonly used for the stage-gate project planning method?",
+          "rank": 2
+        },
+        {
+          "chunkId": 113,
+          "question": "Which kind of product effort in large companies is the waterfall method well-suited for, and why can strictly using it create problems for startups building breakthrough products?",
+          "rank": 1
+        },
+        {
+          "chunkId": 117,
+          "question": "In steering a new venture, lacking what makes it hard to decide when and how to change course?",
+          "rank": 2
+        },
+        {
+          "chunkId": 121,
+          "question": "What common shortcoming do the “Build-It-and-They-Will-Come” and waterfall startup approaches share regarding how they handle direction and feedback?",
+          "rank": 1
+        },
+        {
+          "chunkId": 125,
+          "question": "Which three influences shaped the guidelines for entrepreneurial idea generation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 129,
+          "question": "What term does the passage use for creating new ideas by linking unrelated concepts?",
+          "rank": 1
+        },
+        {
+          "chunkId": 133,
+          "question": "What three guidelines should shape a good brainstorming session for entrepreneurs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 138,
+          "question": "What follow-up should an entrepreneur pursue if a large share of landing-page visitors register, given that signups don’t involve a purchase commitment?",
+          "rank": 1
+        },
+        {
+          "chunkId": 142,
+          "question": "In direct marketing, what term is used for mailing offers for a magazine that hasn’t been produced yet to gauge interest?",
+          "rank": 1
+        },
+        {
+          "chunkId": 146,
+          "question": "What is the name of the bias that leads people to overrate positive outcomes while downplaying the chances of negative ones?",
+          "rank": 2
+        },
+        {
+          "chunkId": 150,
+          "question": "How many of the poorly evaluated inventions were brought to market, and did any of them succeed?",
+          "rank": 1
+        },
+        {
+          "chunkId": 154,
+          "question": "For completely novel offerings, what effect does the lean startup approach have on the dependability of entrepreneurs’ estimates?",
+          "rank": 1
+        },
+        {
+          "chunkId": 158,
+          "question": "When assessing whether to continue a project, what should a rational person base the decision on instead of prior unrecoverable expenditures?",
+          "rank": 1
+        },
+        {
+          "chunkId": 162,
+          "question": "After its strategic shift, what line of business did Chegg enter?",
+          "rank": 1
+        },
+        {
+          "chunkId": 167,
+          "question": "According to the passage, at what milestone should a startup begin scaling its business?",
+          "rank": 1
+        },
+        {
+          "chunkId": 171,
+          "question": "According to the passage, what type of platform might justifiably expand before becoming profitable due to strong network effects?",
+          "rank": 4
+        },
+        {
+          "chunkId": 176,
+          "question": "Who is especially likely to found a startup that can immediately raise very large venture capital rounds?",
+          "rank": 3
+        },
+        {
+          "chunkId": 180,
+          "question": "Which two big firms are cited as training their managers to adopt lean startup approaches?",
+          "rank": 1
+        },
+        {
+          "chunkId": 185,
+          "question": "List the four categories into which the passage groups the key decisions that make up a startup’s business model.",
+          "rank": 2
+        },
+        {
+          "chunkId": 189,
+          "question": "When do lean startups begin to scale their business?",
+          "rank": 0
+        },
+        {
+          "chunkId": 194,
+          "question": "Which publisher released Eric Ries’s The Lean Startup, and in what year?",
+          "rank": 5
+        },
+        {
+          "chunkId": 198,
+          "question": "Which company’s tech spinoffs were used as evidence in the Industrial and Corporate Change article on how business models capture value from innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 202,
+          "question": "What is the Harvard Business School case number for Eisenmann and Winig’s study on Rent the Runway?",
+          "rank": 1
+        },
+        {
+          "chunkId": 207,
+          "question": "What is the number of the Harvard Business School technical note by Cespedes that addresses letters of intent?",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "overlap": 100,
+      "chunks": 227,
+      "hitAtK": {
+        "1": 0.64,
+        "3": 0.86,
+        "4": 0.9,
+        "5": 0.92
+      },
+      "mrr": 0.7573333333333333,
+      "perQuestion": [
+        {
+          "chunkId": 0,
+          "question": "When was this note last updated?",
+          "rank": 3
+        },
+        {
+          "chunkId": 4,
+          "question": "When MVP experiments have confirmed all key business-model assumptions, what milestone does the startup achieve and what can it begin doing next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 9,
+          "question": "What three operational practices does the lean startup use to accelerate innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 13,
+          "question": "Whose feedback guides revisions to a startup’s product and business model in the improvisational method?",
+          "rank": 2
+        },
+        {
+          "chunkId": 17,
+          "question": "Which individual is granted exclusive access to this document in 2016?",
+          "rank": 0
+        },
+        {
+          "chunkId": 21,
+          "question": "What market forces might push the venture to scale quickly, and what growth limits or late-entrant advantages could counterbalance that drive?",
+          "rank": 1
+        },
+        {
+          "chunkId": 26,
+          "question": "What does the passage say entrepreneurs should do for each part of the business model concerning hypotheses?",
+          "rank": 4
+        },
+        {
+          "chunkId": 30,
+          "question": "In the example conversion funnel, which two stage-to-stage transitions are mentioned where only a fraction of people advance?",
+          "rank": 1
+        },
+        {
+          "chunkId": 34,
+          "question": "What must a team determine about its target market before it can form testable assumptions about customer acquisition costs?",
+          "rank": 2
+        },
+        {
+          "chunkId": 38,
+          "question": "What effect does launching multiple MVPs have on a startup’s product development batch sizes and cycle times?",
+          "rank": 1
+        },
+        {
+          "chunkId": 42,
+          "question": "Why did the team opt for instant teleportation instead of animated walking for avatars in their MVP?",
+          "rank": 1
+        },
+        {
+          "chunkId": 46,
+          "question": "What prompts teams to load an MVP with complex features when courting first adopters, and how could typical customers regard those additions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 50,
+          "question": "Who was responsible for directing user questions to appropriate people during Aardvark’s early SMS trial?",
+          "rank": 1
+        },
+        {
+          "chunkId": 54,
+          "question": "At the first of the two rental events, what proportion of the 125 attendees ended up renting a dress?",
+          "rank": 1
+        },
+        {
+          "chunkId": 58,
+          "question": "What rental percentage did the PDF pilot achieve, and did it clear the pre-set viability bar?",
+          "rank": 1
+        },
+        {
+          "chunkId": 62,
+          "question": "What could cause test users to abandon a prototype even if they like its concept, and what approach enables iterative improvement of the product’s design?",
+          "rank": 1
+        },
+        {
+          "chunkId": 67,
+          "question": "How does the MVP testing method reduce reputation-related risk when an early product may be sparse in features or contain bugs?",
+          "rank": 2
+        },
+        {
+          "chunkId": 71,
+          "question": "What possible effect on their regular retail business made designers hesitant to back a rental model?",
+          "rank": 1
+        },
+        {
+          "chunkId": 75,
+          "question": "Which of Facebook’s two new features—Beacon or News Feed—was ultimately kept after users protested?",
+          "rank": 1
+        },
+        {
+          "chunkId": 79,
+          "question": "What did eBay users request from PayPal shortly after launch regarding their auction listings?",
+          "rank": 1
+        },
+        {
+          "chunkId": 83,
+          "question": "Under what circumstances might an entrepreneur choose to pivot?",
+          "rank": 0
+        },
+        {
+          "chunkId": 87,
+          "question": "Once the venture shows it can satisfy workers, customers, partners, and investors, what actions should it take next?",
+          "rank": 1
+        },
+        {
+          "chunkId": 91,
+          "question": "Under what three circumstances does the author recommend modifying lean methods or choosing a different development path?",
+          "rank": 1
+        },
+        {
+          "chunkId": 95,
+          "question": "In drug development, what do clinical trial rules prohibit researchers from doing with not-yet-validated compounds?",
+          "rank": 1
+        },
+        {
+          "chunkId": 99,
+          "question": "When a real product can’t be placed with users early in development, what method should an entrepreneur use to test their assumptions?",
+          "rank": 1
+        },
+        {
+          "chunkId": 105,
+          "question": "How many alternative approaches to launching a new product, aside from the hypothesis-driven method, does the appendix say to consider?",
+          "rank": 1
+        },
+        {
+          "chunkId": 109,
+          "question": "What is the alternative name commonly used for the stage-gate project planning method?",
+          "rank": 1
+        },
+        {
+          "chunkId": 113,
+          "question": "Which kind of product effort in large companies is the waterfall method well-suited for, and why can strictly using it create problems for startups building breakthrough products?",
+          "rank": 1
+        },
+        {
+          "chunkId": 117,
+          "question": "In steering a new venture, lacking what makes it hard to decide when and how to change course?",
+          "rank": 1
+        },
+        {
+          "chunkId": 121,
+          "question": "What common shortcoming do the “Build-It-and-They-Will-Come” and waterfall startup approaches share regarding how they handle direction and feedback?",
+          "rank": 2
+        },
+        {
+          "chunkId": 125,
+          "question": "Which three influences shaped the guidelines for entrepreneurial idea generation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 129,
+          "question": "What term does the passage use for creating new ideas by linking unrelated concepts?",
+          "rank": 1
+        },
+        {
+          "chunkId": 133,
+          "question": "What three guidelines should shape a good brainstorming session for entrepreneurs?",
+          "rank": 1
+        },
+        {
+          "chunkId": 138,
+          "question": "What follow-up should an entrepreneur pursue if a large share of landing-page visitors register, given that signups don’t involve a purchase commitment?",
+          "rank": 1
+        },
+        {
+          "chunkId": 142,
+          "question": "In direct marketing, what term is used for mailing offers for a magazine that hasn’t been produced yet to gauge interest?",
+          "rank": 2
+        },
+        {
+          "chunkId": 146,
+          "question": "What is the name of the bias that leads people to overrate positive outcomes while downplaying the chances of negative ones?",
+          "rank": 2
+        },
+        {
+          "chunkId": 150,
+          "question": "How many of the poorly evaluated inventions were brought to market, and did any of them succeed?",
+          "rank": 0
+        },
+        {
+          "chunkId": 154,
+          "question": "For completely novel offerings, what effect does the lean startup approach have on the dependability of entrepreneurs’ estimates?",
+          "rank": 1
+        },
+        {
+          "chunkId": 158,
+          "question": "When assessing whether to continue a project, what should a rational person base the decision on instead of prior unrecoverable expenditures?",
+          "rank": 1
+        },
+        {
+          "chunkId": 162,
+          "question": "After its strategic shift, what line of business did Chegg enter?",
+          "rank": 1
+        },
+        {
+          "chunkId": 167,
+          "question": "According to the passage, at what milestone should a startup begin scaling its business?",
+          "rank": 1
+        },
+        {
+          "chunkId": 171,
+          "question": "According to the passage, what type of platform might justifiably expand before becoming profitable due to strong network effects?",
+          "rank": 4
+        },
+        {
+          "chunkId": 176,
+          "question": "Who is especially likely to found a startup that can immediately raise very large venture capital rounds?",
+          "rank": 3
+        },
+        {
+          "chunkId": 180,
+          "question": "Which two big firms are cited as training their managers to adopt lean startup approaches?",
+          "rank": 1
+        },
+        {
+          "chunkId": 185,
+          "question": "List the four categories into which the passage groups the key decisions that make up a startup’s business model.",
+          "rank": 2
+        },
+        {
+          "chunkId": 189,
+          "question": "When do lean startups begin to scale their business?",
+          "rank": 0
+        },
+        {
+          "chunkId": 194,
+          "question": "Which publisher released Eric Ries’s The Lean Startup, and in what year?",
+          "rank": 2
+        },
+        {
+          "chunkId": 198,
+          "question": "Which company’s tech spinoffs were used as evidence in the Industrial and Corporate Change article on how business models capture value from innovation?",
+          "rank": 1
+        },
+        {
+          "chunkId": 202,
+          "question": "What is the Harvard Business School case number for Eisenmann and Winig’s study on Rent the Runway?",
+          "rank": 2
+        },
+        {
+          "chunkId": 207,
+          "question": "What is the number of the Harvard Business School technical note by Cespedes that addresses letters of intent?",
+          "rank": 5
+        }
+      ]
+    }
+  ]
+}

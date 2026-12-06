@@ -20,4 +20,19 @@
 
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
+yarn-error.log* 
+
+server/.env
+server/faiss-index/
+
+# --- added for GitHub upload ---
+node_modules/
+.idea/
+.vscode/
+.env
+server/uploads/
+*.bak
+*.bak-*
+*.orig-*
+server/_peek.mjs
+server/_check.mjs
